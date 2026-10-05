@@ -1,0 +1,27 @@
+{
+  "name": "proyectointegracion",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "npm run dev -w BackEnd"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alxandercal/Proyecto_integrador-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alxandercal/Proyecto_integrador-/issues"
+  },
+  "homepage": "https://github.com/alxandercal/Proyecto_integrador-#readme",
+  "workspaces": [
+    "BackEnd"
+  ]
+}

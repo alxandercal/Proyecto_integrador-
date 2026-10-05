@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuevo envío · Envíos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <main class="container py-4">
+    <div id="mensajes"></div>
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+      <div><h3 class="fw-bold mb-1">Realizar pedido</h3><p class="text-muted mb-0">Captura los datos del envío</p></div>
+      <div class="d-flex gap-2"></div>
+    </div>    <div id="resultado"></div>
+    <div id="formularioEnvio">
+    <form id="formEnvio">
+    <div class="card mb-4">
+      <div class="card-header">Remitente</div>
+      <div class="card-body">
+      <div class="row g-3">
+        <div class="col-md-6"><label class="form-label small text-muted" for="remitente_nombre">Nombre *</label>
+          <input type="text" class="form-control" id="remitente_nombre" required maxlength="100"></div>
+        <div class="col-md-6"><label class="form-label small text-muted" for="remitente_telefono">Teléfono</label>
+          <input type="tel" class="form-control" id="remitente_telefono" maxlength="20"></div>
+        <div class="col-12"><label class="form-label small text-muted" for="direccion_origen">Dirección de origen *</label>
+          <input type="text" class="form-control" id="direccion_origen" required maxlength="200" placeholder="Calle, número, colonia, ciudad"></div>
+      </div>
+      </div>
+    </div>    <div class="card mb-4">
+      <div class="card-header">Destinatario</div>
+      <div class="card-body">
+      <div class="row g-3">
+        <div class="col-md-6"><label class="form-label small text-muted" for="destinatario_nombre">Nombre *</label>
+          <input type="text" class="form-control" id="destinatario_nombre" required maxlength="100"></div>
+        <div class="col-md-6"><label class="form-label small text-muted" for="destinatario_telefono">Teléfono</label>
+          <input type="tel" class="form-control" id="destinatario_telefono" maxlength="20"></div>
+        <div class="col-12"><label class="form-label small text-muted" for="direccion_envio">Dirección de entrega *</label>
+          <input type="text" class="form-control" id="direccion_envio" required maxlength="200" placeholder="Calle, número, colonia, ciudad"></div>
+      </div>
+      </div>
+    </div>    <div class="card mb-4">
+      <div class="card-header">Paquetes</div>
+      <div class="card-body">
+      <div id="paquetes"></div>
+      <button type="button" class="btn btn-outline-primary" id="botonAgregar"><i class="bi bi-plus-lg me-1"></i>Agregar otro paquete</button>
+      </div>
+    </div>      <div class="d-grid d-md-flex justify-content-md-end mb-4">
+        <button type="submit" class="btn btn-primary btn-lg px-5" id="botonEnviar">Solicitar envío</button>
+      </div>
+    </form>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../assets/js/pages/cliente-nuevo-envio.js"></script>
+</body>
+</html>

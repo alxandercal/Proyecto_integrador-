@@ -1,0 +1,10 @@
+const ROLES = Object.freeze({
+  CLIENTE: 'CLIENTE',
+  REPARTIDOR: 'REPARTIDOR',
+  ADMINISTRADOR: 'ADMINISTRADOR',
+  SUPERADMIN: 'SUPERADMIN',
+});
+
+const LISTA_ROLES = Object.values(ROLES);
+
+module.exports = { ROLES, LISTA_ROLES };

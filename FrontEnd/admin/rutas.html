@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rutas · Envíos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <main class="container py-4">
+    <div id="mensajes"></div>
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+      <div><h3 class="fw-bold mb-1">Administrar rutas</h3><p class="text-muted mb-0">Asigna paquetes a los repartidores y revisa las rutas del día</p></div>
+      <div class="d-flex gap-2"></div>
+    </div>    <div class="row g-4 mb-2">
+      <div class="col-lg-8">    <div class="card h-100">
+      <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2"><span>Pedidos en tránsito por asignar</span></div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0">
+            <thead class="table-light"><tr><th><input class="form-check-input" type="checkbox" id="seleccionarTodos"></th><th>Guía</th><th>Destinatario</th><th>Dirección</th><th></th></tr></thead>
+            <tbody id="tablaPorAsignar"></tbody>
+          </table>
+        </div>
+      </div>
+    </div></div>
+      <div class="col-lg-4">
+        <div class="card"><div class="card-header">Asignar a una ruta</div><div class="card-body">
+          <form id="formAsignar" class="vstack gap-3">
+            <div><label class="form-label small text-muted" for="repartidor">Repartidor</label><select class="form-select" id="repartidor"></select></div>
+            <div><label class="form-label small text-muted" for="fechaAsignacion">Fecha de reparto</label><input type="date" class="form-control" id="fechaAsignacion" required></div>
+            <button class="btn btn-primary" type="submit" id="botonAsignar"><i class="bi bi-signpost-split me-1"></i>Asignar seleccionados</button>
+            <div class="small text-muted">Los pedidos REGISTRADOS deben pasar primero a tránsito desde la sección Pedidos.</div>
+          </form>
+        </div></div>
+      </div>
+    </div>
+    <h5 class="fw-bold mt-4 mb-3">Rutas del día</h5>
+    <form id="formConsulta" class="row g-2 mb-3 align-items-end">
+      <div class="col-auto"><input type="date" class="form-control" id="fechaConsulta"></div>
+      <div class="col-auto"><button class="btn btn-outline-primary" type="submit" id="botonConsultar"><i class="bi bi-arrow-repeat me-1"></i>Ver rutas</button></div>
+    </form>
+    <div id="rutasDelDia"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../assets/js/pages/admin-rutas.js"></script>
+</body>
+</html>
